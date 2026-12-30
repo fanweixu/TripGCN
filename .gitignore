@@ -1,0 +1,46 @@
+# Local environments and editors
+.venv/
+venv/
+.env*
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private training outputs and caches
+checkpoints/
+runs/
+logs/
+outputs/
+results/
+experiments/
+experiment_results/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.pkl
+*.npy
+*.npz
+*.csv
+!data/PEMS03/PEMS03.npz
+!data/PEMS04/PEMS04.npz
+!data/PEMS07/PEMS07.npz
+!data/PEMS08/PEMS08.npz
+!data/PEMS??/edges.csv
+
+# Manuscripts, figures and local archives
+*.doc*
+*.tex
+*.bib
+*.pdf
+*.xlsx
+*.png
+*.jpg
+*.svg
+*.eps
+*.zip
+*.tar*
